@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IPS за 10 дней — IPS Desk</title>
+  <meta name="description" content="Структура портфеля: IPS, 3 модельных портфеля, регламент ребалансировки. Без ‘сигналов’ и обещаний доходности. Audit $99 → в счёт Sprint $850." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='24' fill='%23111'/%3E%3Ctext x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' font-size='68' font-family='Arial' fill='%23fff'%3EI%3C/text%3E%3Ctext x='50%' y='78%' dominant-baseline='middle' text-anchor='middle' font-size='28' font-family='Arial' fill='%23fff'%3EDS%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root{
+      --bg:#0b1120; /* slate-950 */
+      --panel:#0f172a; /* slate-900 */
+      --muted:#94a3b8; /* slate-400 */
+      --text:#e2e8f0; /* slate-200 */
+      --accent:#0ea5e9; /* sky-500 */
+      --accent-2:#38bdf8; /* sky-400 */
+      --success:#22c55e;
+      --warning:#f59e0b;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;}
+    a{color:var(--accent-2); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1120px; margin:0 auto; padding:24px}
+    header{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:8px 0}
+    .brand{display:flex; align-items:center; gap:12px; font-weight:700; letter-spacing:.3px}
+    .logo{width:36px; height:36px; border-radius:9px; background:#0a0a0a; display:grid; place-items:center; box-shadow:var(--shadow)}
+    .logo span{font-weight:800; color:#fff}
+    .nav-btns{display:flex; gap:10px; flex-wrap:wrap}
+    .btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:12px 16px; border-radius:12px; border:1px solid rgba(255,255,255,.08); background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02)); color:var(--text); box-shadow:var(--shadow)}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.acc{background:linear-gradient(180deg, var(--accent), var(--accent-2)); color:#001018; font-weight:700; border:none}
+    .btn.ghost{background:transparent}
+    main{display:grid; gap:48px}
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:24px; align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)); border:1px solid rgba(255,255,255,.08); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+    h1{font-size:40px; line-height:1.1; margin:0 0 12px}
+    p.lead{color:var(--muted); font-size:18px; margin:0 0 20px}
+    .kpis{display:flex; gap:16px; flex-wrap:wrap}
+    .kpi{flex:1 1 160px; background:#0c1424; border:1px solid rgba(255,255,255,.08); padding:14px 16px; border-radius:12px}
+    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+    .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+    .price{font-weight:800; font-size:22px; color:#fff}
+    .muted{color:var(--muted)}
+    .list{display:grid; gap:8px; padding-left:18px}
+    .list li{margin:0}
+    details{background:#0b1528; border:1px solid rgba(255,255,255,.08); padding:14px 16px; border-radius:12px}
+    summary{cursor:pointer; font-weight:600}
+    footer{margin-top:12px; padding:24px 0; color:var(--muted); font-size:14px}
+    .cols{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+    .badge{display:inline-block; padding:6px 10px; border-radius:999px; background:rgba(14,165,233,.15); color:var(--accent-2); font-weight:600; font-size:12px; border:1px solid rgba(14,165,233,.35)}
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .grid-4{grid-template-columns:1fr 1fr}
+      .cols{grid-template-columns:1fr}
+      h1{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><div class="logo"><span>ID</span></div> IPS Desk</div>
+      <nav class="nav-btns">
+        <a class="btn ghost" id="formTop" href="#form">Заполнить анкету</a>
+        <a class="btn acc" id="waTop" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="card">
+          <span class="badge">Образовательный сервис</span>
+          <h1>Investment Policy Statement за 10 дней — IPS Desk</h1>
+          <p class="lead">Цели, риск‑профиль, 3 модельных портфеля и правила ребалансировки. Без «купить/продать» и обещаний доходности.</p>
+          <div class="nav-btns">
+            <a class="btn acc" id="waHero" target="_blank" rel="noopener">Написать в WhatsApp</a>
+            <a class="btn" id="formHero" href="#form">Заполнить анкету</a>
+          </div>
+          <div class="kpis" style="margin-top:16px">
+            <div class="kpi">Экономия на комиссиях и налогах</div>
+            <div class="kpi">Дисциплина вместо хаоса</div>
+            <div class="kpi">План взносов и ребалансов</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Что получите</h3>
+          <div class="grid-3">
+            <div class="card" style="padding:16px">
+              <div class="price">Audit $99</div>
+              <div class="muted">30–40 мин</div>
+              <ul class="list">
+                <li>Мини‑аудит издержек (в % и $)</li>
+                <li>Skeleton‑IPS (1 стр.)</li>
+                <li>$99 зачтутся в Sprint</li>
+              </ul>
+            </div>
+            <div class="card" style="padding:16px">
+              <div class="price">Sprint $850</div>
+              <div class="muted">10 дней</div>
+              <ul class="list">
+                <li>Полный IPS (цели, горизонт, риск)</li>
+                <li>3 модельных портфеля</li>
+                <li>Регламент ребалансировки</li>
+                <li>2 созвона + шаблоны Sheets</li>
+              </ul>
+            </div>
+            <div class="card" style="padding:16px">
+              <div class="price">PRO $2,000</div>
+              <ul class="list">
+                <li>Всё из Sprint</li>
+                <li>Аудит издержек/налогов на год</li>
+                <li>+2 созвона, поддержка 60 дней</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="card">
+        <h3 style="margin-top:0">Как это работает</h3>
+        <div class="grid-4">
+          <div class="card" style="padding:16px"><strong>1) Анкета</strong><br><span class="muted">Ответы на 6 вопросов</span></div>
+          <div class="card" style="padding:16px"><strong>2) Диагностика</strong><br><span class="muted">Комиссии и риски в цифрах</span></div>
+          <div class="card" style="padding:16px"><strong>3) IPS + портфели</strong><br><span class="muted">3 модели под ваш горизонт</span></div>
+          <div class="card" style="padding:16px"><strong>4) Внедрение</strong><br><span class="muted">Регламент ребалансов</span></div>
+        </div>
+      </section>
+
+      <!-- FORM (embed or link) -->
+      <section class="card" id="form">
+        <h3 style="margin-top:0">Анкета (1–2 минуты)</h3>
+        <p class="muted" style="margin-top:-4px">Ответьте на вопросы — вышлем IPS‑шаблон и предложим 15‑мин аудит издержек ($99, зачтём в Sprint).</p>
+        <!-- Замените src на публичный URL вашей формы Tally -->
+        <div style="position:relative; padding-top:56.25%; border:1px solid rgba(255,255,255,.08); border-radius:12px; overflow:hidden">
+          <iframe id="tallyFrame" src="https://tally.so/r/waLGeB" title="IPS Desk — анкета" style="position:absolute; left:0; top:0; width:100%; height:100%; border:0; background:#0b1120"></iframe>
+        </div>
+        <div class="nav-btns" style="margin-top:12px">
+          <a class="btn acc" id="waForm" target="_blank" rel="noopener">Написать в WhatsApp</a>
+          <a class="btn" href="#top">Наверх</a>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="cols">
+        <div class="card">
+          <h3 style="margin-top:0">FAQ</h3>
+          <details open><summary>Это инвестиционные рекомендации?</summary><div class="muted">Нет. Это образовательный продукт: структура портфеля и регламент ребалансировки, без индивидуальных «buy/sell» и без обещаний доходности.</div></details>
+          <details><summary>Что входит в Audit $99?</summary><div class="muted">Разбор издержек (в % и $) и Skeleton‑IPS на 1 страницу. Сумма зачтётся при оплате Sprint в течение 14 дней.</div></details>
+          <details><summary>Сколько длится Sprint?</summary><div class="muted">Около 10 дней: 2 созвона по 45–60 минут + домашние шаги и внедрение шаблонов.</div></details>
+          <details><summary>Как проходят созвоны?</summary><div class="muted">Zoom/Meet по договорённости, материалы — в Google Sheets/Docs.</div></details>
+          <details><summary>Возвраты?</summary><div class="muted">До старта — полный возврат; после старта — частичный, пропорционально невыполненной части (подробности в Terms).</div></details>
+          <details><summary>Юридически это безопасно?</summary><div class="muted">Мы работаем в формате образования/исследований. Решения принимаете вы; риски оцениваете вы. Никаких «сигналов» и «гарантий доходности».</div></details>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Контакты</h3>
+          <p class="muted" style="margin-top:-4px">E‑mail: <a href="mailto:support@ipsdesk.com">support@ipsdesk.com</a><br>WhatsApp: по кнопкам на странице.</p>
+          <p class="muted">Ссылки: <a id="privacyLink" target="_blank" rel="noopener">Privacy Policy</a> • <a id="discLink" target="_blank" rel="noopener">Disclaimer</a> • <a id="termsLink" target="_blank" rel="noopener">Terms & Refunds</a></p>
+        </div>
+      </section>
+
+      <footer>
+        <div>© <span id="year"></span> IPS Desk. Материалы носят образовательный и исследовательский характер и <strong>не являются</strong> индивидуальной инвестиционной рекомендацией, рекламой ценных бумаг или призывом к действию.</div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // === НАСТРОЙКИ: ЗАМЕНИТЕ ПЛЕЙСХОЛДЕРЫ НИЖЕ ===
+    const WA_LINK = "https://wa.me/message/3YXXV6LQKLPHH1";
+    const PRIVACY_URL = "https://circular-pine-56c.notion.site/Privacy-Policy-IPS-Desk-2523eb7072ce802e8c96ffd4b0f35f13?source=copy_link";
+    const DISCLAIMER_URL = "https://circular-pine-56c.notion.site/Disclaimer-IPS-Desk-2523eb7072ce80019206fef763cc9a4d?source=copy_link";
+    const TERMS_URL = "https://circular-pine-56c.notion.site/Terms-Refunds-IPS-Desk-2523eb7072ce80ccb349e42e49cd0c1e?source=copy_link"; // если нет — можно оставить пустым
+    // === КОНЕЦ НАСТРОЕК ===
+
+    // Проставляем ссылки
+    const waBtns = [document.getElementById('waTop'), document.getElementById('waHero'), document.getElementById('waForm')];
+    waBtns.forEach(btn => { if(btn) btn.href = WA_LINK; });
+    const setLink = (id, url) => { const a=document.getElementById(id); if(a && url){ a.href=url; a.style.pointerEvents='auto'; } };
+    setLink('privacyLink', PRIVACY_URL);
+    setLink('discLink', DISCLAIMER_URL);
+    setLink('termsLink', TERMS_URL);
+
+    // Переносим UTM-метки в ссылки (если пришли из рекламы)
+    const params = new URLSearchParams(location.search);
+    function appendParams(url){
+      try{
+        if(!url) return url;
+        const u = new URL(url);
+        params.forEach((v,k)=>{ if(!u.searchParams.has(k)) u.searchParams.set(k,v); });
+        return u.toString();
+      }catch(e){ return url; }
+    }
+    waBtns.forEach(btn=>{ if(btn) btn.href = appendParams(btn.href); });
+    const tally = document.getElementById('tallyFrame');
+    if(tally && tally.src && tally.src.includes('http')) tally.src = appendParams(tally.src);
+
+    // Год в футере
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
